@@ -106,8 +106,8 @@ After execution completes, you will see:
 
 | Model | Avg Tokens / Sec | Avg Prompt Latency (ms) | Peak Ollama RAM (MB) |
 | :--- | :---: | :---: | :---: |
-| `qwen2.5-coder:1.5b` | *paste value* | *paste value* | *paste value* |
-| `qwen2.5-coder:3b` | *paste value* | *paste value* | *paste value* |
+| `qwen2.5-coder:1.5b` | *18.96* | *230.55* | *228.67* |
+| `qwen2.5-coder:3b` | *10.13* | *399.69* | *177.32* |
 
 ---
 
